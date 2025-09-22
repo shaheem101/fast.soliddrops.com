@@ -1,0 +1,22 @@
+# Jekyll configuration for Soliddrops
+title: Soliddrops - Premium Epoxy Flooring Solutions Saudi Arabia
+description: Leading epoxy flooring contractors in Riyadh, Jeddah, and Dammam. Industrial epoxy, polyurethane coating, and waterproofing specialists.
+url: https://shaheem101.github.io
+baseurl: /fast.soliddrops.com
+
+# Company information
+author: Soliddrops
+email: info@soliddrops.com
+phone: "+966502131112"
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude files
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://shaheem101.github.io/fast.soliddrops.com/sitemap.xml
+Sitemap: https://fast.soliddrops.com/sitemap.xml
